@@ -1,0 +1,3 @@
+echo "finance.db" > .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
